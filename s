@@ -906,3 +906,43 @@ anilkumar b h
 4.	Click Console Output.
 5.	Verify that all pipeline stages are successful.
 RESULT: Successfully created a Jenkins pipeline to execute a Python application, build and tag a Docker image, push it to a local Docker Registry, and pull and run the image.
+
+
+
+"package cf.fc;
+
+import java.time.Duration;
+import org.openqa.selenium.*;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class LoginTest {
+    public static void main(String[] args) throws Exception {
+        var d = new ChromeDriver();
+        d.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        d.get("https://iqacvvce.co.in/devops/index.php");
+        d.findElement(By.cssSelector("input[type='text'], input:not([type])")).sendKeys("661693052151");
+        d.findElement(By.cssSelector("[type='password']")).sendKeys("VVCE_COLl_ALC3", Keys.ENTER);
+        Thread.sleep(3000);
+        System.out.println("Login test executed successfully\nPage Title: " + d.getTitle());
+        d.quit();
+    }
+}
+" does this short code have everthing matching this without a speck of difference? "package cf.fc;
+
+import java.time.Duration;
+import org.openqa.selenium.*;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class LoginTest {
+    public static void main(String[] args) throws Exception {
+        var d = new ChromeDriver();
+        d.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        d.get("https://iqacvvce.co.in/devops/index.php");
+        d.findElement(By.cssSelector("input[type='text'], input:not([type])")).sendKeys("661693052151");
+        d.findElement(By.cssSelector("[type='password']")).sendKeys("VVCE_COLl_ALC3", Keys.ENTER);
+        Thread.sleep(3000);
+        System.out.println("Login test executed successfully\nPage Title: " + d.getTitle());
+        d.quit();
+    }
+}
+"
